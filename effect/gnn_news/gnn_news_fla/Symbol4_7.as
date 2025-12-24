@@ -1,0 +1,14 @@
+package gnn_news_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class Symbol4_7 extends MovieClip
+   {
+      
+      public function Symbol4_7()
+      {
+         super();
+      }
+   }
+}
+

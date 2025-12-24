@@ -1,0 +1,14 @@
+package ncc_transportation04_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class transportationPt02_1 extends MovieClip
+   {
+      
+      public function transportationPt02_1()
+      {
+         super();
+      }
+   }
+}
+

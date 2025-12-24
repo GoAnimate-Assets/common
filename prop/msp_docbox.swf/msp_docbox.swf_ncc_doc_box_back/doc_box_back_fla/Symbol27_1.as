@@ -1,0 +1,16 @@
+package doc_box_back_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class Symbol27_1 extends MovieClip
+   {
+      
+      public var theColor_ccColorA:MovieClip;
+      
+      public function Symbol27_1()
+      {
+         super();
+      }
+   }
+}
+

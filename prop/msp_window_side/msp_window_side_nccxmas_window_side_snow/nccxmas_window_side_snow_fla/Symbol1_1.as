@@ -1,0 +1,18 @@
+package nccxmas_window_side_snow_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class Symbol1_1 extends MovieClip
+   {
+      
+      public var theColor_ccColorB:MovieClip;
+      
+      public var theColor_ccColorA:MovieClip;
+      
+      public function Symbol1_1()
+      {
+         super();
+      }
+   }
+}
+
